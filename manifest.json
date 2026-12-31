@@ -1,0 +1,9 @@
+{
+  "id": "typed-alias-links",
+  "name": "Typed Alias Links",
+  "version": "1.0.0",
+  "minAppVersion": "1.16.2",
+  "description": "Accept a [[ link suggestion and keep the text you typed as the display text.",
+  "author": "asuyer",
+  "isDesktopOnly": false
+}
